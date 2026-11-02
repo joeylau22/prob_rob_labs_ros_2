@@ -41,6 +41,7 @@ setup(
             'gz_pose_publisher = gz_pose_publisher.gz_pose_publisher:main',
             'cmd_vel_noise_injector = cmd_vel_noise_injector.cmd_vel_noise_injector:main',
             'feature_mean_counter = feature_mean_counter.feature_mean_counter:main',
+            'ekf_odom = ekf_odom.ekf_odom:main',
         ],
     }
 )

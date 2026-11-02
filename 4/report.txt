@@ -1,0 +1,9 @@
+assignment 1:
+linear velocity:
+mean = -4.53E-4 ms-1
+stdev = 4.52E-3 ms-1 
+
+angular velocity:
+mean = -4.66E-4 ms-1
+stdev = 4.26E-3 ms-1 
+
