@@ -14,7 +14,8 @@ data_files=[
     ('share/ament_index/resource_index/packages', ['resource/' + package_name]),
     ('share/' + package_name, ['package.xml']),
     (os.path.join('share', package_name, 'worlds'), glob('worlds/*.world')),
-    (os.path.join('share', package_name, 'config'), glob('config/*.yaml')),
+    (os.path.join('share', package_name, 'config'),
+     glob('config/*.yaml') + glob('config/*.json')),
     (os.path.join('share', package_name, 'launch'), launch_files),
 ]
 
@@ -42,6 +43,9 @@ setup(
             'cmd_vel_noise_injector = cmd_vel_noise_injector.cmd_vel_noise_injector:main',
             'feature_mean_counter = feature_mean_counter.feature_mean_counter:main',
             'ekf_odom = ekf_odom.ekf_odom:main',
+            'ekf_localization = ekf_localization.ekf_localization:main',
+            'ekf_error = ekf_localization.ekf_error:main',
+            'map_odom_tf = ekf_localization.map_odom_tf:main',
         ],
     }
 )
